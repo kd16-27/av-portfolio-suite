@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AV Room Operations Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div><p class="eyebrow">PORTFOLIO LAB · SIMULATED TELEMETRY</p><h1>Room Q-201 Operations</h1><p>Networked AV health, incidents, and SLA visibility</p></div>
+    <div class="clock"><span id="clock">--:--:--</span><small>UTC · Auto-refresh 5s</small></div>
+  </header>
+  <main>
+    <section class="metrics" id="metrics"></section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Device Health</h2><p>Latency and state are generated locally for demonstration.</p></div><button id="inject">Inject fault</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Device</th><th>Role</th><th>IP</th><th>VLAN</th><th>Latency</th><th>Status</th></tr></thead><tbody id="devices"></tbody></table></div>
+    </section>
+    <section class="grid">
+      <article class="panel"><h2>Signal Path</h2><div id="signalPath" class="signal-path"></div></article>
+      <article class="panel"><h2>Open Incidents</h2><div id="incidents"></div></article>
+    </section>
+    <section class="panel"><h2>Event Log</h2><ol id="events" class="events"></ol></section>
+  </main>
+  <footer>Lab build · Replace simulated results with your personally verified evidence before publishing.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
+

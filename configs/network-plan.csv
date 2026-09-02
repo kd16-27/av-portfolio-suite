@@ -1,0 +1,9 @@
+device,role,vlan,vlan_name,ip_address,address_method,poe,criticality
+Core Switch,AV network,10,AV-CONTROL,10.20.10.2,static,no,critical
+Touch Panel,User control,10,AV-CONTROL,10.20.10.20,static,yes,high
+Encoder 01,BYOD transmitter,20,AV-VIDEO,10.20.20.21,static,yes,critical
+Decoder 01,Display A receiver,20,AV-VIDEO,10.20.20.31,static,yes,critical
+Decoder 02,Display B receiver,20,AV-VIDEO,10.20.20.32,static,yes,critical
+Camera 01,Tracking camera,20,AV-VIDEO,10.20.20.41,static,yes,high
+Audio DSP,AEC and matrix mixer,30,AV-AUDIO,10.20.30.10,static,yes,critical
+
