@@ -1,0 +1,16 @@
+{
+  "site": "Fictional Conference Room A — DEMO ONLY",
+  "simulation": true,
+  "devices": [
+    {"id": "switch", "name": "Simulated Core Switch"},
+    {"id": "encoder", "name": "Simulated AV Encoder"},
+    {"id": "decoder", "name": "Simulated AV Decoder"},
+    {"id": "dsp", "name": "Simulated Audio DSP"}
+  ],
+  "tests": [
+    {"id": "N-01", "name": "Control network path", "device_id": "switch", "required": true, "outcome": "PASS", "evidence": "synthetic test fixture"},
+    {"id": "V-01", "name": "Source-to-display routing", "device_id": "decoder", "required": true, "outcome": "PASS", "evidence": "synthetic test fixture"},
+    {"id": "A-01", "name": "DSP signal processing", "device_id": "dsp", "required": true, "outcome": "NOT_RUN", "evidence": ""},
+    {"id": "M-01", "name": "Simulated decoder alarm", "device_id": "decoder", "required": false, "outcome": "FAIL", "evidence": "injected synthetic fault"}
+  ]
+}
