@@ -33,6 +33,16 @@ python3 calculations/engineering_calcs.py
 python3 -m unittest discover -s tests -v
 ```
 
+## Multicast capacity planner
+
+Model distinct multicast groups crossing a single trunk, propagation to subscribed receiver ports, mixed source bitrates and per-link capacity. The demonstration uses fictional inputs and needs no network connection or external Python dependencies.
+
+```bash
+python3 calculations/multicast_budget.py
+```
+
+See [multicast capacity planning](docs/multicast-capacity.md) for the worked example, JSON input format, verification commands and scope limitations.
+
 ## Design assumptions
 
 | Item | Assumption |
